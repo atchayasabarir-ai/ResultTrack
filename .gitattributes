@@ -1,0 +1,4 @@
+# Shell scripts must keep LF line endings or Git Bash cannot run them
+*.sh text eol=lf
+*.java text eol=lf
+*.md text eol=lf
